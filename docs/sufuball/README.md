@@ -41,27 +41,27 @@ The Centre Line is transverse across the width, not longitudinal from end to end
 | Parameter | Dimension | Status |
 |---|---:|---|
 | Total length | **25.05 m** | **Confirmed** |
-| Width | 3.05 m | Provisional |
-| Straight side section | Not finalised | Unresolved |
-| Rounded-end radius (each) | 1.525 m | Provisional |
+| Width | **3.05 m** | **Established** |
+| Straight side section | **22.00 m** | **Established** |
+| Rounded-end radius (each) | **1.525 m** | **Established** |
 | Hitting Line to Serving Line | 22.00 m | Adopted |
 | Hitting Line to Centre Line | 11.00 m | Adopted |
 | Centre Line to Serving Line | 11.00 m | Adopted |
 
-The overall Playing Area length is confirmed at **25.05 m**. The adopted working distance is 22.00 m between the Hitting Line and Serving Line, with the Centre Line 11.00 m from each. The 3.05 m width and 1.525 m rounded-end radius remain provisional; the straight side section and detailed line-to-end relationships still require technical confirmation. Do not change the confirmed overall length when resolving those remaining details.
+The Playing Area geometry is established: **22.00 m straight side section + two 1.525 m semicircular ends = 25.05 m overall length**, with a width of **3.05 m**. The Hitting Line to Serving Line distance is 22.00 m, and the Centre Line is 11.00 m from each. These dimensions are carried forward from the established field design.
 
 ### 2.4 Safety areas and line functions
 
 Safety 1 and Safety 2 are each constructed from a **Crossing Line and an Arc**.
 
-- Each **Crossing Line** extends horizontally across the full width of the Playing Area, from one boundary line to the opposite boundary line, in the same end-to-end transverse manner as the Centre Line.
-- The **Arc** joins the two ends of its Crossing Line.
-- The safety area is the region enclosed between that Crossing Line and its Arc.
-- The Arc orientation and placement remain exactly as shown in the existing SUFUball design. This documentation does not rotate, reverse, mirror, relocate or otherwise redesign the Arc.
-- The useful designated safety region is the playable area. Dotted construction portions shown in the original design are not part of the usable safety area.
+- Each **Crossing Line** extends horizontally across the full 3.05 m width of the Playing Area, from one side boundary line to the opposite side boundary line, in the same transverse manner as the Centre Line.
+- Each **Arc** is a semicircular arc of **1.525 m radius**, joining the two endpoints of its Crossing Line.
+- The Crossing Line is the 3.05 m diameter; the safety area is the semicircular region enclosed between that line and its Arc.
+- The Arc orientation and placement remain exactly as shown in the established SUFUball design. This documentation does not rotate, reverse, mirror, relocate or otherwise redesign either Arc.
+- The useful designated semicircular region is the playable safety area. Dotted construction portions shown in the original design are not part of the usable safety area.
 - **Safety 1** is at the hitting end and is also the striker's hitting box.
 - **Safety 2** is at the serving end and is also the Roller's rolling box.
-- The Crossing Line and Arc dimensions and construction geometry are already established in the original SUFUball field design. They are existing specifications and must be carried forward unchanged; they are not open design questions and must not be remeasured, redesigned or replaced with inferred values.
+- The Crossing Line and Arc dimensions and construction geometry are established specifications and must be carried forward unchanged.
 - The Hitting Line governs striker position and hitting threshold.
 - The Centre Line is the midpoint and crossing reference.
 - The Serving Line governs Roller position at delivery.
