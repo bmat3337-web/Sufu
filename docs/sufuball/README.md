@@ -270,7 +270,7 @@ The umpire is responsible for controlling the conduct and continuity of play wit
 - The umpire controls readiness and begins the next play when the players are ready.
 
 ### 67.6 Matters not yet specified
-The following are not established by the current rule decisions and must not be assumed: number of umpires or other officials; their field positions; formal hand or verbal signals; communication and appeal procedure; review or referral system; detailed timing protocols; and penalties for umpire-related or procedural infringements. These remain open for later rules development.
+The match is officiated by **two umpires, one stationed at each end**. The following remain unspecified and must not be assumed: detailed responsibilities and movement of each umpire during play; any additional officials; formal hand or verbal signals; communication and appeal procedure; review or referral system; detailed timing protocols; and penalties for umpire-related or procedural infringements. These remain open for later rules development.
 
 
 ## 15. Open specifications
@@ -281,7 +281,7 @@ These matters require further decisions; this document does not invent answers:
 - Playing surface, turf specification, drainage and maintenance.
 - Surveyed coordinates and tolerances for all outer and inner markings.
 - Play Resume Area dimensions, location, direction and restart protocol.
-- Number and positioning of officials, signals, communication and review.
+- Detailed responsibilities and movement of the two umpires (one stationed at each end); any additional officials; signals, communication and review.
 - Match duration, intervals, warm-up, toss/innings order and abandonment.
 - Registered squad size, reserves, eligibility and injury replacements.
 - Fielding substitution procedure and limits.
