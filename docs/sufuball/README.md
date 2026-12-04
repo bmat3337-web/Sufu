@@ -6,6 +6,7 @@
 
 This file is the consolidated SUFUball sport concept and working rules reference. Supporting engineering and validation records are maintained alongside it:
 
+- [Founding Constitution and Institutional Establishment Framework](./founding-constitution-and-institutional-establishment.md) — proposed constitutional architecture, founding assembly, interim governance, transition to representative permanent institutions and legal-establishment decisions.
 - [Governance, Administration and Institutional Organisation Framework](./governance-administration-framework.md) — working framework for international, regional, national, provincial and grassroots administration. It is a development document, not an adopted constitution or final legal instrument.
 - [Playing Capsule field diagram](./playing-capsule.svg) — schematic field reference; not a construction survey.
 - [Ball Engineering Specification](./ball-engineering-specification.md) — controlled prototype-stage ball requirements and approval gates.
