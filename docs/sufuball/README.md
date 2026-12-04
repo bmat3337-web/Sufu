@@ -293,6 +293,45 @@ The supplied *Soccer & Handball Ball Sizes Reference* (page 1) provides comparis
 
 **Provisional prototype investigation range:** 40–46 cm circumference and 250–300 g. This is a test range only, not an approved final specification. Grip, surface texture, firmness, internal construction and the ball's behaviour when rolled and struck must be assessed alongside size and mass. Mass alone does not determine travel distance.
 
+## 14.2 Proposed ball prototype test protocol
+
+This protocol is for evaluating candidate balls against the established design requirements. It does not approve a final ball specification or introduce a maximum travel-distance rule.
+
+### Candidate comparison matrix
+
+Test a balanced set of candidate circumferences and masses within the current working ranges:
+
+| Candidate | Circumference | Target mass |
+|---|---:|---:|
+| A | 40 cm | 250 g |
+| B | 40 cm | 275 g |
+| C | 40 cm | 300 g |
+| D | 43 cm | 250 g |
+| E | 43 cm | 275 g |
+| F | 43 cm | 300 g |
+| G | 46 cm | 250 g |
+| H | 46 cm | 275 g |
+| I | 46 cm | 300 g |
+
+These are target combinations for prototype selection, not final tolerances. Record each prototype's actual measured circumference and mass. Keep construction, material, surface texture and firmness as consistent as practical when comparing size and mass; record any unavoidable differences.
+
+### Test sequence
+
+1. **One-hand hold:** assess whether players can securely hold and control the ball in one hand while stationary and while moving. Record grip difficulty, slippage and whether hand size affects control.
+2. **Release and handling:** assess controlled release, pickup and transfer between hands or players as relevant to fielding. Record accidental drops and handling difficulty.
+3. **Roll behaviour:** conduct repeated ground rolls on the same surface and record travel distance, deviation from the intended line, bounce and consistency.
+4. **Strike behaviour:** use the same marked starting position, surface and strike method for each candidate. Record the distance travelled after each strike, flight or bounce behaviour, and consistency. Use repeated trials and more than one striker where possible.
+5. **Practical play trial:** use the candidates in representative SUFUball play to assess whether the ball can be fielded, returned and established in a safety area in a controllable manner.
+6. **Safety and durability:** inspect for painful impact, unexpected rebound, seam or surface failure, deformation, loss of firmness and damage after repeated use.
+
+### Evidence record
+
+For every trial, record prototype identifier, actual circumference, actual mass, construction and firmness, surface condition, playing surface, player identifier, test type, measured travel distance, observed bounce or deviation, handling observations and any safety or durability issue. Keep raw trial results; do not record only averages.
+
+### Evaluation and selection
+
+Compare the candidates on secure one-hand control, controllable roll and strike distance, repeatability, fielding practicality, safety and durability. Review the results together rather than selecting on mass or circumference alone. The final specification should be approved only after the prototype evidence supports a clear choice. Until then, retain 40–46 cm circumference and 250–300 g as provisional investigation ranges.
+
 ## 15. Open specifications
 
 These matters require further decisions; this document does not invent answers:
