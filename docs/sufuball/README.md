@@ -336,7 +336,7 @@ Compare the candidates on secure one-hand control, controllable roll and strike 
 
 These matters require further decisions; this document does not invent answers:
 - Surveyed marking tolerances and field coordinates for the already-established Safety 1 and Safety 2 construction; their geometry and dimensions are not open for redesign.
-- Final ball material, exact circumference and mass, pressure/firmness, surface texture, colour and permitted condition. The one-hand grip and limited carry-distance requirements are established; the 46–50 cm / 250–300 g prototype range remains provisional pending trials.
+- Final ball material, exact circumference and mass, pressure/firmness, surface texture, colour and permitted condition. The one-hand grip and limited carry-distance requirements are established; the 40–46 cm / 250–300 g prototype range remains provisional pending trials.
 - Playing surface, turf specification, drainage and maintenance.
 - Surveyed coordinates and tolerances for all outer and inner markings.
 - Play Resume Area dimensions, location, direction and restart protocol.
