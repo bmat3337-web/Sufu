@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1500" viewBox="0 0 1100 1500">
+<defs><style>
+.title{font:700 34px Arial;fill:#fff}.sub{font:18px Arial;fill:#eee}.h{font:700 23px Arial;fill:#42105F}.label{font:700 18px Arial;fill:#222}.small{font:16px Arial;fill:#333}.dim{font:700 18px Arial;fill:#222}.teal{stroke:#138A8A;stroke-width:5}.brown{stroke:#95501b;stroke-width:6}.outer{fill:#f8fff8;stroke:#176a28;stroke-width:8}.inner{fill:#fff;stroke:#222;stroke-width:6}.safe{fill:#e6f6ff;stroke:#168ac2;stroke-width:2}.dash{stroke-dasharray:12 8}
+</style></defs>
+<rect width="1100" height="1500" fill="#fff"/>
+<rect width="1100" height="115" fill="#42105F"/>
+<text x="50" y="58" class="title">SUFUball® — CENTRAL CAPSULE / PLAYING AREA</text>
+<text x="50" y="91" class="sub">Dimensioned working diagram • not to construction scale</text>
+<!-- capsule outer silhouette: width 244, overall height 1002; 25.05m total, radius 1.525m -->
+<path class="inner" d="M280 360 L280 1120 A122 122 0 0 0 524 1120 L524 360 A122 122 0 0 0 280 360 Z"/>
+<!-- Safety zones within end caps -->
+<path class="safe" d="M280 360 A122 122 0 0 1 524 360 L524 425 L280 425 Z"/>
+<path class="safe" d="M280 1055 L524 1055 L524 1120 A122 122 0 0 1 280 1120 Z"/>
+<!-- safety hatching -->
+<g stroke="#168ac2" stroke-width="3">
+<path d="M295 405 l35 -35 M330 425 l65 -65 M390 425 l65 -65 M450 425 l55 -55"/>
+<path d="M295 1070 l35 35 M330 1055 l65 65 M390 1055 l65 65 M450 1055 l55 55"/>
+</g>
+<!-- internal lines -->
+<line x1="280" y1="425" x2="524" y2="425" class="brown"/>
+<line x1="280" y1="740" x2="524" y2="740" class="teal dash"/>
+<line x1="280" y1="1055" x2="524" y2="1055" class="brown"/>
+<text x="402" y="395" text-anchor="middle" class="label">SAFETY 1</text>
+<text x="402" y="465" text-anchor="middle" class="label" fill="#95501b">HITTING LINE</text>
+<text x="402" y="720" text-anchor="middle" class="label" fill="#138A8A">CENTRE LINE</text>
+<text x="402" y="1035" text-anchor="middle" class="label" fill="#95501b">SERVING LINE</text>
+<text x="402" y="1095" text-anchor="middle" class="label">SAFETY 2</text>
+<!-- width -->
+<line x1="280" y1="300" x2="524" y2="300" stroke="#222" stroke-width="2"/>
+<path d="M280 300 l15 -8 v16 z M524 300 l-15 -8 v16 z" fill="#222"/>
+<text x="402" y="280" text-anchor="middle" class="dim">3.05 m PLAYING WIDTH</text>
+<!-- total length -->
+<line x1="590" y1="238" x2="590" y2="1242" stroke="#222" stroke-width="2"/>
+<path d="M590 238 l-8 16 h16 z M590 1242 l-8 -16 h16 z" fill="#222"/>
+<text x="625" y="750" class="dim" transform="rotate(90 625 750)" text-anchor="middle">25.05 m TOTAL PLAYING AREA LENGTH</text>
+<!-- 22m straight length -->
+<line x1="555" y1="425" x2="555" y2="1055" stroke="#138A8A" stroke-width="2"/>
+<path d="M555 425 l-7 14 h14 z M555 1055 l-7 -14 h14 z" fill="#138A8A"/>
+<text x="570" y="740" class="dim" transform="rotate(90 570 740)" text-anchor="middle">22.00 m HITTING–SERVING LINE DISTANCE</text>
+<!-- 11m halves -->
+<text x="700" y="560" class="dim">11.00 m</text><text x="700" y="590" class="small">Hitting line to</text><text x="700" y="615" class="small">centre line</text>
+<text x="700" y="850" class="dim">11.00 m</text><text x="700" y="880" class="small">Centre line to</text><text x="700" y="905" class="small">serving line</text>
+<text x="700" y="340" class="small">TOP RADIUS: 1.525 m</text>
+<text x="700" y="1160" class="small">BOTTOM RADIUS: 1.525 m</text>
+<text x="700" y="1200" class="small">Straight section: 22.00 m</text>
+<!-- rules callouts -->
+<rect x="650" y="430" width="390" height="440" rx="18" fill="#f4eff8" stroke="#d6c8e0" stroke-width="2"/>
+<text x="680" y="475" class="h">PLAYING AREA RULES</text>
+<text x="680" y="525" class="small">Safety 1 — hitting end; striker's box.</text>
+<text x="680" y="575" class="small">Striker must be inside Safety 1</text>
+<text x="680" y="600" class="small">and behind the Hitting Line to hit.</text>
+<text x="680" y="665" class="small">Centre Line — midpoint, 11 m from</text>
+<text x="680" y="690" class="small">each transverse line.</text>
+<text x="680" y="755" class="small">Roller must be inside Safety 2 and</text>
+<text x="680" y="780" class="small">behind Serving Line when rolling.</text>
+<text x="680" y="835" class="small">Safety 2 — serving end; Roller's box.</text>
+<rect x="60" y="1320" width="980" height="115" rx="16" fill="#f4eff8"/>
+<text x="85" y="1365" class="h">Important construction note</text>
+<text x="85" y="1400" class="small">Only the useful designated safety-box regions are playable; dotted construction portions are excluded.</text>
+<text x="85" y="1425" class="small">Safety-box detailed construction geometry remains subject to final technical confirmation.</text>
+</svg>
