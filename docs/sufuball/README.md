@@ -61,7 +61,7 @@ Safety 1 and Safety 2 are each constructed from a **Crossing Line and an Arc**.
 - The useful designated safety region is the playable area. Dotted construction portions shown in the original design are not part of the usable safety area.
 - **Safety 1** is at the hitting end and is also the striker's hitting box.
 - **Safety 2** is at the serving end and is also the Roller's rolling box.
-- Exact arc radii, construction dimensions and marking tolerances remain to be technically documented from the original drawing; no new values are inferred here.
+- The Crossing Line and Arc dimensions and construction geometry are already established in the original SUFUball field design. They are existing specifications and must be carried forward unchanged; they are not open design questions and must not be remeasured, redesigned or replaced with inferred values.
 - The Hitting Line governs striker position and hitting threshold.
 - The Centre Line is the midpoint and crossing reference.
 - The Serving Line governs Roller position at delivery.
