@@ -1,27 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="1450" viewBox="0 0 1100 1450">
-<defs><style>.title{font:700 34px Arial;fill:#fff}.sub{font:18px Arial;fill:#eee}.h{font:700 23px Arial;fill:#42105F}.label{font:700 18px Arial;fill:#222}.small{font:16px Arial;fill:#333}.dim{font:700 18px Arial;fill:#222}</style></defs>
-<rect width="1100" height="1450" fill="#fff"/><rect width="1100" height="115" fill="#42105F"/>
-<text x="45" y="58" class="title">SUFUball® — PLAYING AREA</text><text x="45" y="91" class="sub">Conceptual schematic • not to scale • dimensions under refinement</text>
-<rect x="50" y="150" width="1000" height="1090" rx="80" fill="#f7fff7" stroke="#176a28" stroke-width="8"/>
-<text x="550" y="195" text-anchor="middle" class="h">OUTER CAPSULE — FIELD REFERENCE</text>
-<text x="550" y="228" text-anchor="middle" class="dim">92 m overall × 56 m wide • 36 m straight sides • 28 m end radii</text>
-<line x1="90" y1="695" x2="1010" y2="695" stroke="#138A8A" stroke-width="4" stroke-dasharray="14 9"/>
-<text x="550" y="680" text-anchor="middle" class="label">OUTER CAPSULE CENTRE LINE</text>
-<!-- central playing area schematic -->
-<rect x="390" y="360" width="320" height="670" rx="160" fill="#fff" stroke="#222" stroke-width="6"/>
-<rect x="390" y="360" width="320" height="105" rx="50" fill="#e6f6ff" stroke="#168ac2" stroke-width="2"/>
-<rect x="390" y="925" width="320" height="105" rx="50" fill="#e6f6ff" stroke="#168ac2" stroke-width="2"/>
-<text x="550" y="420" text-anchor="middle" class="label">SAFETY 1</text>
-<text x="550" y="492" text-anchor="middle" class="label">HITTING LINE</text>
-<line x1="390" y1="695" x2="710" y2="695" stroke="#138A8A" stroke-width="4" stroke-dasharray="12 8"/>
-<text x="550" y="680" text-anchor="middle" class="label">CENTRE LINE</text>
-<text x="550" y="900" text-anchor="middle" class="label">SERVING LINE</text>
-<text x="550" y="985" text-anchor="middle" class="label">SAFETY 2</text>
-<text x="550" y="1080" text-anchor="middle" class="dim">PLAYING AREA — CENTRAL CAPSULE</text>
-<text x="550" y="1115" text-anchor="middle" class="small">22 m between Hitting Line and Serving Line</text>
-<text x="550" y="1145" text-anchor="middle" class="small">11 m from each line to Centre Line</text>
-<rect x="105" y="1280" width="890" height="125" rx="16" fill="#f4eff8"/>
-<text x="135" y="1325" class="h">Still provisional / unresolved</text>
-<text x="135" y="1360" class="small">Playing Area width, total length, straight section and rounded-end radius are not final.</text>
-<text x="135" y="1388" class="small">Safety-area construction geometry also requires final technical confirmation.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1500" viewBox="0 0 1400 1500">
+<defs>
+ <style>
+ .title{font:700 34px Arial;fill:#fff}.sub{font:18px Arial;fill:#eee}
+ .h{font:700 23px Arial;fill:#42105F}.label{font:700 18px Arial;fill:#222}
+ .small{font:16px Arial;fill:#333}.dim{font:700 18px Arial;fill:#222}
+ .field{fill:#eaf5e8;stroke:#176a28;stroke-width:8}
+ .play{fill:#fff;stroke:#222;stroke-width:5}
+ .safety{fill:#dff2ff;stroke:#168ac2;stroke-width:2}
+ .cross{stroke:#168ac2;stroke-width:3}.mark{stroke:#9a6a18;stroke-width:3}
+ .centre{stroke:#138A8A;stroke-width:3;stroke-dasharray:12 8}
+ </style>
+</defs>
+<rect width="1400" height="1500" fill="#fff"/>
+<rect width="1400" height="115" fill="#42105F"/>
+<text x="45" y="58" class="title">SUFUball® — FIELD GEOMETRY</text>
+<text x="45" y="91" class="sub">Established dimensions • schematic views • inner detail enlarged for legibility</text>
+
+<!-- Outer Capsule: proportional 56:92 -->
+<text x="330" y="160" text-anchor="middle" class="h">OUTER CAPSULE</text>
+<rect x="165" y="205" width="330" height="542" rx="165" class="field"/>
+<line x1="165" y1="476" x2="495" y2="476" class="centre"/>
+<text x="330" y="458" text-anchor="middle" class="label">CENTRE LINE</text>
+<line x1="165" y1="411" x2="495" y2="411" class="mark"/>
+<line x1="165" y1="541" x2="495" y2="541" class="mark"/>
+<text x="330" y="395" text-anchor="middle" class="small">HITTING LINE</text>
+<text x="330" y="566" text-anchor="middle" class="small">SERVING LINE</text>
+<text x="330" y="260" text-anchor="middle" class="small">TOP END R = 28 m</text>
+<text x="330" y="700" text-anchor="middle" class="small">BOTTOM END R = 28 m</text>
+<text x="330" y="790" text-anchor="middle" class="dim">92.00 m × 56.00 m</text>
+<text x="330" y="820" text-anchor="middle" class="small">36.00 m straight sides • 28.00 m end radii</text>
+
+<!-- Central Playing Area enlarged -->
+<text x="940" y="160" text-anchor="middle" class="h">CENTRAL CAPSULE — PLAYING AREA</text>
+<text x="940" y="190" text-anchor="middle" class="small">Enlarged detail • dimensions labelled</text>
+<rect x="870" y="245" width="140" height="1150" rx="70" class="play"/>
+<!-- Safety 1 semicircular end region: diameter at top tangent -->
+<path d="M 870 315 A 70 70 0 0 1 1010 315 L 870 315 Z" class="safety"/>
+<line x1="870" y1="315" x2="1010" y2="315" class="cross"/>
+<!-- Safety 2 semicircular end region -->
+<path d="M 870 1325 A 70 70 0 0 0 1010 1325 L 870 1325 Z" class="safety"/>
+<line x1="870" y1="1325" x2="1010" y2="1325" class="cross"/>
+
+<!-- Internal transverse markings at 11m intervals, schematic position relative to line spacing -->
+<line x1="870" y1="820" x2="1010" y2="820" class="centre"/>
+<line x1="870" y1="570" x2="1010" y2="570" class="mark"/>
+<line x1="870" y1="1070" x2="1010" y2="1070" class="mark"/>
+
+<text x="940" y="285" text-anchor="middle" class="label">SAFETY 1</text>
+<text x="940" y="550" text-anchor="middle" class="small">HITTING LINE</text>
+<text x="940" y="800" text-anchor="middle" class="label">CENTRE LINE</text>
+<text x="940" y="1050" text-anchor="middle" class="small">SERVING LINE</text>
+<text x="940" y="1365" text-anchor="middle" class="label">SAFETY 2</text>
+
+<!-- Dimension callouts -->
+<line x1="850" y1="315" x2="815" y2="315" stroke="#333" stroke-width="2"/>
+<line x1="850" y1="1325" x2="815" y2="1325" stroke="#333" stroke-width="2"/>
+<text x="795" y="825" text-anchor="end" class="dim">25.05 m overall</text>
+<text x="795" y="855" text-anchor="end" class="small">22.00 m straight section</text>
+<text x="795" y="885" text-anchor="end" class="small">1.525 m radius each end</text>
+<text x="940" y="225" text-anchor="middle" class="dim">3.05 m width</text>
+<text x="1035" y="585" class="small">11.00 m</text>
+<text x="1035" y="610" class="small">Hitting → Centre</text>
+<text x="1035" y="1085" class="small">11.00 m</text>
+<text x="1035" y="1110" class="small">Centre → Serving</text>
+<text x="940" y="1440" text-anchor="middle" class="dim">22.00 m between Hitting and Serving Lines</text>
+
+<rect x="70" y="900" width="600" height="420" rx="18" fill="#f4eff8"/>
+<text x="105" y="955" class="h">SAFETY AREA CONSTRUCTION</text>
+<text x="105" y="1005" class="label">Each safety area consists of:</text>
+<text x="125" y="1050" class="small">• A full-width Crossing Line (3.05 m diameter)</text>
+<text x="125" y="1090" class="small">• A semicircular Arc joining the line endpoints</text>
+<text x="125" y="1130" class="small">• Arc radius: 1.525 m</text>
+<text x="125" y="1170" class="small">• The enclosed semicircle is the playable safety area</text>
+<text x="105" y="1240" class="small">Safety 1 and Safety 2 retain their established</text>
+<text x="105" y="1270" class="small">orientation and placement in the original design.</text>
+
+<text x="70" y="1400" class="small">Outer Capsule: 92.00 m × 56.00 m • Playing Area: 25.05 m × 3.05 m</text>
+<text x="70" y="1430" class="small">Schematic illustration; dimensions and established geometry govern.</text>
 </svg>
