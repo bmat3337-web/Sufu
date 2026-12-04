@@ -269,19 +269,27 @@ The umpire is responsible for controlling the conduct and continuity of play wit
 - The previously discussed five-second period is not an automatic timer and does not itself trigger a Roll or restart.
 - The umpire controls readiness and begins the next play when the players are ready.
 
-### 67.6 Matters not yet specified
-The match is officiated by **two umpires, one stationed at each end**. The following remain unspecified and must not be assumed: detailed responsibilities and movement of each umpire during play; any additional officials; formal hand or verbal signals; communication and appeal procedure; review or referral system; detailed timing protocols; and penalties for umpire-related or procedural infringements. These remain open for later rules development.
+### 67.6 Two-umpire arrangement and responsibilities
+The match is officiated by **two umpires, one stationed at each end**.
+
+- **Rolling-end umpire:** controls and observes the Roll/delivery and monitors the attacker reaching the safety area at the Rolling end.
+- **Opposite-end umpire:** monitors the attacker reaching the safety area at the opposite, hitting end.
+- **Safety-position observation:** the umpires observe whether the relevant player plays the ball from behind the applicable safety boundary, applying the established position requirements.
+- **Doubt:** when the striker calls **DOUBT**, the umpire acknowledges the call, verifies it and gives the decision. The call remains subject to the established Doubt rule.
+- **Run Out / close arrival decision:** both umpires participate in deciding the sequence where an attacker reaches safety before the ball is established in that safety area. The decision applies the established first-event test; reaching the useful safety region first means the attacker is safe.
+
+The following remain unspecified: any additional officials; formal hand or verbal signals; detailed communication and appeal procedure; review or referral system; detailed timing protocols; and penalties for umpire-related or procedural infringements.
 
 
 ## 15. Open specifications
 
 These matters require further decisions; this document does not invent answers:
-- Exact usable Safety 1 and Safety 2 boundaries, construction arcs, dimensions and marking tolerances.
+- Surveyed marking tolerances and field coordinates for the already-established Safety 1 and Safety 2 construction; their geometry and dimensions are not open for redesign.
 - Ball material, size, mass, pressure/firmness, colour and permitted condition.
 - Playing surface, turf specification, drainage and maintenance.
 - Surveyed coordinates and tolerances for all outer and inner markings.
 - Play Resume Area dimensions, location, direction and restart protocol.
-- Detailed responsibilities and movement of the two umpires (one stationed at each end); any additional officials; signals, communication and review.
+- Any additional officials; formal umpire signals; detailed communication and appeal procedure; review or referral system.
 - Match duration, intervals, warm-up, toss/innings order and abandonment.
 - Registered squad size, reserves, eligibility and injury replacements.
 - Fielding substitution procedure and limits.
