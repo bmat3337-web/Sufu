@@ -6,6 +6,7 @@
 
 This file is the consolidated SUFUball sport concept and working rules reference. Supporting engineering and validation records are maintained alongside it:
 
+- [Zimbabwe National Constitution — SRC Review and Adoption Draft](./zimbabwe-national-constitution-src-review-draft.md) — full working constitution for legal and founder review, with governance articles, membership, provincial affiliation, finance, discipline, safeguarding and SRC filing crosswalk.
 - [Zimbabwe National Establishment and Launch Framework](./zimbabwe-national-establishment-and-launch-framework.md) — proposed national governance, SRC regulatory pathway, provincial rollout, clubs, schools, controlled sport introduction and national competition readiness.
 - [Founding Constitution and Institutional Establishment Framework](./founding-constitution-and-institutional-establishment.md) — proposed constitutional architecture, founding assembly, interim governance, transition to representative permanent institutions and legal-establishment decisions.
 - [Governance, Administration and Institutional Organisation Framework](./governance-administration-framework.md) — working framework for international, regional, national, provincial and grassroots administration. It is a development document, not an adopted constitution or final legal instrument.
