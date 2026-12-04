@@ -291,7 +291,7 @@ The supplied *Soccer & Handball Ball Sizes Reference* (page 1) provides comparis
 - Handball Size 1: 50–52 cm circumference; 290–330 g.
 - Handball Size 2: 54–56 cm circumference; 325–375 g.
 
-**Provisional prototype investigation range:** 46–50 cm circumference and 250–300 g. This is a test range only, not an approved final specification. Grip, surface texture, firmness, internal construction and the ball's behaviour when rolled and struck must be assessed alongside size and mass. Mass alone does not determine travel distance.
+**Provisional prototype investigation range:** 40–46 cm circumference and 250–300 g. This is a test range only, not an approved final specification. Grip, surface texture, firmness, internal construction and the ball's behaviour when rolled and struck must be assessed alongside size and mass. Mass alone does not determine travel distance.
 
 ## 15. Open specifications
 
