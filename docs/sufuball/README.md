@@ -235,20 +235,43 @@ Delivery accounting:
 
 Team Bakery must equal the sum of individual Bakery. A crossing is one point credited to the striker and one point in the team total, not two team points. The partner does not receive the individual point. Earned Bakery remains after dismissal.
 
-## 14. Umpire responsibilities
+## 14. Rule 67 — Umpire authority and match control
 
-The umpire controls readiness, Roll authorisation, BALL DEAD calls, dismissal decisions, safety-area establishment, substitutions and restarts.
+The umpire is responsible for controlling the conduct and continuity of play within the rules of SUFUball. The umpire's authority covers readiness, Roll authorisation, BALL DEAD decisions, safety-area establishment, dismissal decisions, substitutions and restarts.
 
-The umpire:
-- Checks the Roller's required position at delivery.
-- Adjudicates whether the ball is established inside a safety area.
-- Determines whether an attacker reached safety first.
-- Calls dismissals and identifies classifications.
-- Controls substitutions while the ball is dead.
-- Authorises restarts after cycle resets and boundary interruptions.
-- Maintains or supervises the official score and delivery record.
+### 67.1 Readiness and Roll authorisation
+- The umpire determines when the two attackers, Roller and fielding team are ready for the next play.
+- The umpire authorises the Roll before delivery.
+- At authorisation, the umpire checks that the Roller is inside Safety 2 and behind the Serving/Rolling Line.
+- The umpire also checks the restriction that no more than two fielders may be above or on the Centre Line on the Safety 1 / hitting side at the moment the Roll is authorised.
+- The umpire does not authorise the next Roll until any required ball-dead reset or substitution has been completed and the participants are ready.
 
-The previously discussed five-second period is not an automatic timer. The umpire controls readiness and starts the next play when players are ready. Detailed timing protocols and penalties remain open.
+### 67.2 Ball-dead control
+- After the fielding team establishes the ball in either Safety 1 or Safety 2 under the established ball-establishment test, the umpire calls **BALL DEAD**.
+- The umpire controls the transition from the completed play to preparation for the next crossing cycle.
+- A cycle reset does not reset or alter the Roller's existing ten-roll allocation.
+
+### 67.3 Safety-area and dismissal decisions
+- The umpire determines whether the ball has been successfully established in a safety area.
+- The umpire determines whether an attacker reached the useful playable region of the relevant safety area before the ball was established there.
+- Each attacker is judged independently.
+- The umpire adjudicates close calls by applying the established first-event test: attacker arrival or fielding-team ball establishment.
+- The umpire records or confirms the dismissal classification: **OUT — MISSED (M)** or **OUT — RUN OUT (RO)**.
+
+### 67.4 Substitution control
+- The umpire receives the captain's substitution request.
+- A voluntary substitution may occur only after play has stopped and while the ball is dead, before the next cycle is authorised.
+- The umpire stops play, confirms the substitution is permitted under the applicable substitution rule, authorises the player change and controls the restart.
+- Dismissal replacements are distinguished from voluntary substitutions and are handled under the dismissal rules.
+
+### 67.5 Restart control and readiness interval
+- The umpire authorises a restart only after the relevant restart procedure is complete and players are ready.
+- The previously discussed five-second period is not an automatic timer and does not itself trigger a Roll or restart.
+- The umpire controls readiness and begins the next play when the players are ready.
+
+### 67.6 Matters not yet specified
+The following are not established by the current rule decisions and must not be assumed: number of umpires or other officials; their field positions; formal hand or verbal signals; communication and appeal procedure; review or referral system; detailed timing protocols; and penalties for umpire-related or procedural infringements. These remain open for later rules development.
+
 
 ## 15. Open specifications
 
