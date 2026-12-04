@@ -2,6 +2,20 @@
 
 **Document status:** Consolidated working concept. Confirmed rules, working dimensions and unresolved specifications are distinguished. This document does not claim that unresolved matters are final competition regulations.
 
+## Document set and controlled references
+
+This file is the consolidated SUFUball sport concept and working rules reference. Supporting engineering and validation records are maintained alongside it:
+
+- [Playing Capsule field diagram](./playing-capsule.svg) — schematic field reference; not a construction survey.
+- [Ball Engineering Specification](./ball-engineering-specification.md) — controlled prototype-stage ball requirements and approval gates.
+- [Ball Construction Design Framework](./ball-construction-design-framework.md) — candidate construction systems and unresolved design choices.
+- [Ball Material Evaluation Matrix](./ball-material-evaluation-matrix.md) — material comparison criteria and decision gates.
+- [Ball Prototype Manufacturing Brief](./ball-prototype-manufacturing-brief.md) — requirements for prototype development and manufacturer quotations.
+- [Repeatable Ball Prototype Test Protocol](./ball-prototype-repeatable-test-protocol.md) — controlled comparison procedures.
+- [Ball Prototype Trial Record](./ball-prototype-trial-record.csv) — raw trial-data template.
+
+The supporting documents do not override the rules in this file. Confirmed sport rules remain distinct from provisional engineering ranges and unresolved specifications.
+
 ## 1. Sport identity and objective
 
 SUFUball is a two-team field sport in which two active attackers operate as a pair against a fielding side. After a valid strike, the pair attempt to cross between two designated safety areas. The fielding team retrieves and returns the ball, then establishes it in a safety area to stop play or dismiss an attacker. SUFUball has its own crossing and safety-area mechanism; it is not a variant of cricket, baseball or association football.
@@ -350,7 +364,7 @@ These matters require further decisions; this document does not invent answers:
 ## 16. Recommended validation sequence
 
 1. Produce surveyed dimensioned plans for outer Capsule and central Playing Area.
-2. Confirm exact usable geometry of Safety 1 and Safety 2.
+2. Survey and verify field marking positions and tolerances against the already-established Safety 1 and Safety 2 geometry; do not redesign their construction.
 3. Build a marked prototype field using temporary lines and safety-area markings.
 4. Run controlled trials for rolling accuracy, crossing time, retrieval, ball establishment and safety.
 5. Record outcomes, disputed calls, dismissal frequency and player movement.
