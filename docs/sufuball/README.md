@@ -12,43 +12,43 @@ SUFUball is a two-team field sport in which two active attackers operate as a pa
 
 The complete outer field is the **Capsule**. The smaller central capsule is the **Playing Area**. The outer field contains no large Safety 1 or Safety 2 zones; those exist only within the Playing Area.
 
-### 2.1 Outer Capsule — revised working dimensions
+### 2.1 Outer Capsule — established field reference
 
 | Parameter | Dimension |
 |---|---:|
-| Overall length, end to end | 81.05 m |
+| Overall length, end to end | 92.00 m |
 | Maximum width | 56.00 m |
-| Straight longitudinal side length (each) | 25.05 m |
+| Straight longitudinal side length (each) | 36.00 m |
 | Top semicircle radius | 28.00 m |
 | Bottom semicircle radius | 28.00 m |
-| Centre line from either extreme end | 40.525 m |
+| Centre line from either extreme end | 46.00 m |
 
-Geometry: 25.05 m straight section + 28.00 m top radius + 28.00 m bottom radius = 81.05 m overall length. Width = 2 × 28.00 m = 56.00 m. The straight side length equals the total length of the inner Playing Area. This supersedes the earlier 92 m overall-length / 36 m straight-side interpretation.
+Geometry: 36.00 m straight section + 28.00 m top radius + 28.00 m bottom radius = 92.00 m overall length. Width = 2 × 28.00 m = 56.00 m. These outer Capsule dimensions and its midpoint Centre Line are retained as the field reference; they are not changed to fit the inner Playing Area.
 
 ### 2.2 Outer field markings
 
 The Hitting Line, Centre Line and Serving Line are parallel transverse markings. Each crosses the full field width from one longitudinal boundary to the opposite boundary.
 
 - **Hitting Line:** 11.00 m toward the hitting end from the Centre Line.
-- **Centre Line:** across the full width at the midpoint of the Capsule's overall length; 40.525 m from either extreme end.
+- **Centre Line:** across the full width at the midpoint of the Capsule's overall length; 46.00 m from either extreme end.
 - **Serving Line:** 11.00 m toward the serving end from the Centre Line.
 - Hitting Line to Serving Line distance: **22.00 m**.
 
 The Centre Line is transverse across the width, not longitudinal from end to end. Hitting Line and Serving Line are distinct lines on opposite sides of it.
 
-### 2.3 Central Capsule / Playing Area — working dimensions
+### 2.3 Central Capsule / Playing Area — partially specified
 
 | Parameter | Dimension |
 |---|---:|
-| Total length | 25.05 m |
-| Width | 3.05 m |
-| Straight side section | 22.00 m |
-| Rounded-end radius (each) | 1.525 m |
+| Total length | Not finalised |
+| Width | 3.05 m (provisional) |
+| Straight side section | Not finalised |
+| Rounded-end radius (each) | 1.525 m (provisional) |
 | Hitting Line to Serving Line | 22.00 m |
 | Hitting Line to Centre Line | 11.00 m |
 | Centre Line to Serving Line | 11.00 m |
 
-Geometry: 22.00 m straight section + 1.525 m + 1.525 m rounded ends = 25.05 m.
+The adopted working distance is 22.00 m between the Hitting Line and Serving Line, with the Centre Line 11.00 m from each. The overall Playing Area length, straight-section length, width and rounded-end radii are not yet approved as final. The 3.05 m width and 1.525 m end radius remain provisional. Any overall-length calculation that adds rounded ends to the 22.00 m line separation depends on where those lines sit relative to the rounded ends; that geometry has not been confirmed.
 
 ### 2.4 Safety areas and line functions
 
