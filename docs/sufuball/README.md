@@ -36,19 +36,19 @@ The Hitting Line, Centre Line and Serving Line are parallel transverse markings.
 
 The Centre Line is transverse across the width, not longitudinal from end to end. Hitting Line and Serving Line are distinct lines on opposite sides of it.
 
-### 2.3 Central Capsule / Playing Area — partially specified
+### 2.3 Central Capsule / Playing Area — established length; other dimensions partly provisional
 
-| Parameter | Dimension |
-|---|---:|
-| Total length | Not finalised |
-| Width | 3.05 m (provisional) |
-| Straight side section | Not finalised |
-| Rounded-end radius (each) | 1.525 m (provisional) |
-| Hitting Line to Serving Line | 22.00 m |
-| Hitting Line to Centre Line | 11.00 m |
-| Centre Line to Serving Line | 11.00 m |
+| Parameter | Dimension | Status |
+|---|---:|---|
+| Total length | **25.05 m** | **Confirmed** |
+| Width | 3.05 m | Provisional |
+| Straight side section | Not finalised | Unresolved |
+| Rounded-end radius (each) | 1.525 m | Provisional |
+| Hitting Line to Serving Line | 22.00 m | Adopted |
+| Hitting Line to Centre Line | 11.00 m | Adopted |
+| Centre Line to Serving Line | 11.00 m | Adopted |
 
-The adopted working distance is 22.00 m between the Hitting Line and Serving Line, with the Centre Line 11.00 m from each. The overall Playing Area length, straight-section length, width and rounded-end radii are not yet approved as final. The 3.05 m width and 1.525 m end radius remain provisional. Any overall-length calculation that adds rounded ends to the 22.00 m line separation depends on where those lines sit relative to the rounded ends; that geometry has not been confirmed.
+The overall Playing Area length is confirmed at **25.05 m**. The adopted working distance is 22.00 m between the Hitting Line and Serving Line, with the Centre Line 11.00 m from each. The 3.05 m width and 1.525 m rounded-end radius remain provisional; the straight side section and detailed line-to-end relationships still require technical confirmation. Do not change the confirmed overall length when resolving those remaining details.
 
 ### 2.4 Safety areas and line functions
 
