@@ -52,10 +52,16 @@ The overall Playing Area length is confirmed at **25.05 m**. The adopted working
 
 ### 2.4 Safety areas and line functions
 
+Safety 1 and Safety 2 are each constructed from a **Crossing Line and an Arc**.
+
+- Each **Crossing Line** extends horizontally across the full width of the Playing Area, from one boundary line to the opposite boundary line, in the same end-to-end transverse manner as the Centre Line.
+- The **Arc** joins the two ends of its Crossing Line.
+- The safety area is the region enclosed between that Crossing Line and its Arc.
+- The Arc orientation and placement remain exactly as shown in the existing SUFUball design. This documentation does not rotate, reverse, mirror, relocate or otherwise redesign the Arc.
+- The useful designated safety region is the playable area. Dotted construction portions shown in the original design are not part of the usable safety area.
 - **Safety 1** is at the hitting end and is also the striker's hitting box.
 - **Safety 2** is at the serving end and is also the Roller's rolling box.
-- Safety areas use circular construction geometry, but only the useful designated half/region is the playable safety box. Dotted construction portions are excluded.
-- The exact usable safety-box construction dimensions and marking tolerances remain open for final technical confirmation.
+- Exact arc radii, construction dimensions and marking tolerances remain to be technically documented from the original drawing; no new values are inferred here.
 - The Hitting Line governs striker position and hitting threshold.
 - The Centre Line is the midpoint and crossing reference.
 - The Serving Line governs Roller position at delivery.
