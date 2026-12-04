@@ -281,11 +281,23 @@ The match is officiated by **two umpires, one stationed at each end**.
 The following remain unspecified: any additional officials; formal hand or verbal signals; detailed communication and appeal procedure; review or referral system; detailed timing protocols; and penalties for umpire-related or procedural infringements.
 
 
+## 14.1 Ball design requirements (working specification)
+
+The SUFUball ball must be small enough for a player to hold securely in one hand. It must have sufficient mass that it does not carry too far when struck. These are the governing design requirements; the final ball dimensions, mass and construction remain subject to prototype testing.
+
+The supplied *Soccer & Handball Ball Sizes Reference* (page 1) provides comparison points:
+- Soccer Size 1: 46–51 cm circumference; approximately 200–230 g.
+- Handball Size 0: 46–48 cm circumference; 230–270 g.
+- Handball Size 1: 50–52 cm circumference; 290–330 g.
+- Handball Size 2: 54–56 cm circumference; 325–375 g.
+
+**Provisional prototype investigation range:** 46–50 cm circumference and 250–300 g. This is a test range only, not an approved final specification. Grip, surface texture, firmness, internal construction and the ball's behaviour when rolled and struck must be assessed alongside size and mass. Mass alone does not determine travel distance.
+
 ## 15. Open specifications
 
 These matters require further decisions; this document does not invent answers:
 - Surveyed marking tolerances and field coordinates for the already-established Safety 1 and Safety 2 construction; their geometry and dimensions are not open for redesign.
-- Ball material, size, mass, pressure/firmness, colour and permitted condition.
+- Final ball material, exact circumference and mass, pressure/firmness, surface texture, colour and permitted condition. The one-hand grip and limited carry-distance requirements are established; the 46–50 cm / 250–300 g prototype range remains provisional pending trials.
 - Playing surface, turf specification, drainage and maintenance.
 - Surveyed coordinates and tolerances for all outer and inner markings.
 - Play Resume Area dimensions, location, direction and restart protocol.
