@@ -19,6 +19,7 @@ This file is the consolidated SUFUball sport concept and working rules reference
 - [Founding Constitution and Institutional Establishment Framework](./founding-constitution-and-institutional-establishment.md) — proposed constitutional architecture, founding assembly, interim governance, transition to representative permanent institutions and legal-establishment decisions.
 - [Governance, Administration and Institutional Organisation Framework](./governance-administration-framework.md) — working framework for international, regional, national, provincial and grassroots administration. It is a development document, not an adopted constitution or final legal instrument.
 - [Playing Capsule field diagram](./playing-capsule.svg) — schematic field reference; not a construction survey.
+- [National Equipment, Apparel, Protective Gear and Technical Product Standards Framework](./national-equipment-apparel-protective-gear-and-technical-product-standards-framework.md) — product categories, ball approval controls, apparel, footwear, protective equipment, officials' equipment, testing, manufacturing quality, procurement and recalls.
 - [Ball Engineering Specification](./ball-engineering-specification.md) — controlled prototype-stage ball requirements and approval gates.
 - [Ball Construction Design Framework](./ball-construction-design-framework.md) — candidate construction systems and unresolved design choices.
 - [Ball Material Evaluation Matrix](./ball-material-evaluation-matrix.md) — material comparison criteria and decision gates.
