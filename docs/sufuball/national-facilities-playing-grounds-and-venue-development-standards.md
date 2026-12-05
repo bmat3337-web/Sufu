@@ -140,13 +140,13 @@ The following are proposed administrative categories, not automatic entitlements
 
 | Feature | Established dimension |
 |---|---:|
-| Overall length | 92.00 m |
-| Overall width | 56.00 m |
-| Straight longitudinal section | 36.00 m |
-| Radius of each semicircular end | 28.00 m |
-| Centre Line from either extreme end | 46.00 m |
+| Overall length | **148.00 m** |
+| Overall width | **56.00 m** |
+| Straight longitudinal side length (each) | **92.00 m** |
+| Radius of each semicircular end | **28.00 m** |
+| Centre Line from either extreme end | **74.00 m** |
 
-7.3 The geometry is 36.00 m straight section plus two 28.00 m semicircular ends, producing 92.00 m overall length. The width is 56.00 m.
+7.3 Each straight longitudinal side is 92.00 m long. Each rounded end is a semicircle of 28.00 m radius, adding 28.00 m from its tangent point to the extreme end. Overall length is therefore 92.00 + 28.00 + 28.00 = **148.00 m**. The maximum width is 2 × 28.00 m = **56.00 m**. The transverse Centre Line is located at the midpoint, **74.00 m from either extreme end**. This replaces the earlier 92.00 m overall / 36.00 m straight-side interpretation.
 
 7.4 The central Playing Area geometry is:
 
@@ -159,7 +159,7 @@ The following are proposed administrative categories, not automatic entitlements
 
 7.5 The Hitting Line, Centre Line and Serving Line are distinct, parallel transverse markings. The Hitting Line to Serving Line distance is 22.00 m; the Centre Line is 11.00 m from each.
 
-7.6 The Centre Line is transverse across the width at the midpoint of the overall Capsule, 46.00 m from either extreme end. It is not a longitudinal centre axis.
+7.6 The Centre Line is transverse across the width at the midpoint of the overall Capsule, 74.00 m from either extreme end. It is not a longitudinal centre axis.
 
 7.7 Safety 1 and Safety 2 are constructed within the Playing Area from a Crossing Line and a semicircular Arc of 1.525 m radius. Safety 1 is at the hitting end and Safety 2 at the serving end. Their established construction and orientation shall be preserved.
 

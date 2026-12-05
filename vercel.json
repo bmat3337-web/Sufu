@@ -1,5 +1,6 @@
 {
   "rewrites": [
+    { "source": "/sport", "destination": "/sport.html" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }

@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1500" viewBox="0 0 1400 1500">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1600" viewBox="0 0 1400 1600">
 <defs>
  <style>
  .title{font:700 34px Arial;fill:#fff}.sub{font:18px Arial;fill:#eee}
- .h{font:700 23px Arial;fill:#42105F}.label{font:700 18px Arial;fill:#222}
+ .h{font:700 23px Arial;fill:#173f32}.label{font:700 18px Arial;fill:#222}
  .small{font:16px Arial;fill:#333}.dim{font:700 18px Arial;fill:#222}
  .field{fill:#eaf5e8;stroke:#176a28;stroke-width:8}
  .play{fill:#fff;stroke:#222;stroke-width:5}
@@ -16,19 +16,19 @@
 <text x="45" y="58" class="title">SUFUball® — FIELD GEOMETRY</text>
 <text x="45" y="91" class="sub">Established dimensions • schematic views • inner detail enlarged for legibility</text>
 
-<!-- Outer Capsule: proportional 56:92 -->
+<!-- Outer Capsule: proportional 56:148; 5 SVG units per metre -->
 <text x="330" y="160" text-anchor="middle" class="h">OUTER CAPSULE</text>
-<rect x="165" y="205" width="330" height="542" rx="165" class="field"/>
-<line x1="165" y1="476" x2="495" y2="476" class="centre"/>
-<text x="330" y="458" text-anchor="middle" class="label">CENTRE LINE</text>
-<line x1="165" y1="411" x2="495" y2="411" class="mark"/>
-<line x1="165" y1="541" x2="495" y2="541" class="mark"/>
-<text x="330" y="395" text-anchor="middle" class="small">HITTING LINE</text>
-<text x="330" y="566" text-anchor="middle" class="small">SERVING LINE</text>
-<text x="330" y="260" text-anchor="middle" class="small">TOP END R = 28 m</text>
-<text x="330" y="700" text-anchor="middle" class="small">BOTTOM END R = 28 m</text>
-<text x="330" y="790" text-anchor="middle" class="dim">92.00 m × 56.00 m</text>
-<text x="330" y="820" text-anchor="middle" class="small">36.00 m straight sides • 28.00 m end radii</text>
+<rect x="190" y="205" width="280" height="740" rx="140" class="field"/>
+<line x1="190" y1="575" x2="470" y2="575" class="centre"/>
+<text x="330" y="555" text-anchor="middle" class="label">CENTRE LINE</text>
+<line x1="190" y1="520" x2="470" y2="520" class="mark"/>
+<line x1="190" y1="630" x2="470" y2="630" class="mark"/>
+<text x="330" y="505" text-anchor="middle" class="small">HITTING LINE</text>
+<text x="330" y="655" text-anchor="middle" class="small">SERVING LINE</text>
+<text x="330" y="335" text-anchor="middle" class="small">TOP END R = 28 m</text>
+<text x="330" y="815" text-anchor="middle" class="small">BOTTOM END R = 28 m</text>
+<text x="330" y="985" text-anchor="middle" class="dim">148.00 m × 56.00 m</text>
+<text x="330" y="1015" text-anchor="middle" class="small">92.00 m straight sides • 28.00 m end radii</text>
 
 <!-- Central Playing Area enlarged -->
 <text x="940" y="160" text-anchor="middle" class="h">CENTRAL CAPSULE — PLAYING AREA</text>
@@ -65,16 +65,16 @@
 <text x="1035" y="1110" class="small">Centre → Serving</text>
 <text x="940" y="1440" text-anchor="middle" class="dim">22.00 m between Hitting and Serving Lines</text>
 
-<rect x="70" y="900" width="600" height="420" rx="18" fill="#f4eff8"/>
-<text x="105" y="955" class="h">SAFETY AREA CONSTRUCTION</text>
-<text x="105" y="1005" class="label">Each safety area consists of:</text>
-<text x="125" y="1050" class="small">• A full-width Crossing Line (3.05 m diameter)</text>
-<text x="125" y="1090" class="small">• A semicircular Arc joining the line endpoints</text>
-<text x="125" y="1130" class="small">• Arc radius: 1.525 m</text>
-<text x="125" y="1170" class="small">• The enclosed semicircle is the playable safety area</text>
-<text x="105" y="1240" class="small">Safety 1 and Safety 2 retain their established</text>
-<text x="105" y="1270" class="small">orientation and placement in the original design.</text>
+<rect x="70" y="1080" width="600" height="300" rx="18" fill="#eef4ef"/>
+<text x="105" y="1135" class="h">SAFETY AREA CONSTRUCTION</text>
+<text x="105" y="1185" class="label">Each safety area consists of:</text>
+<text x="125" y="1230" class="small">• A full-width Crossing Line (3.05 m diameter)</text>
+<text x="125" y="1270" class="small">• A semicircular Arc joining the line endpoints</text>
+<text x="125" y="1310" class="small">• Arc radius: 1.525 m</text>
+<text x="125" y="1350" class="small">• The enclosed semicircle is the playable safety area</text>
+<text x="105" y="1410" class="small">Safety 1 and Safety 2 retain their established</text>
+<text x="105" y="1440" class="small">orientation and placement in the original design.</text>
 
-<text x="70" y="1400" class="small">Outer Capsule: 92.00 m × 56.00 m • Playing Area: 25.05 m × 3.05 m</text>
-<text x="70" y="1430" class="small">Schematic illustration; dimensions and established geometry govern.</text>
+<text x="70" y="1510" class="small">Outer Capsule: 148.00 m × 56.00 m • Playing Area: 25.05 m × 3.05 m</text>
+<text x="70" y="1540" class="small">Schematic illustration; dimensions and established geometry govern.</text>
 </svg>

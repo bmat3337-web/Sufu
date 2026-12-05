@@ -2,6 +2,7 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 import tailwindcss from '@tailwindcss/vite'
 import svgr from 'vite-plugin-svgr'
+import { resolve } from 'node:path'
 
 // Custom plugin to handle ?import&react syntax (alias to ?react)
 const svgImportPlugin = () => ({
@@ -17,6 +18,7 @@ const svgImportPlugin = () => ({
 
 // https://vite.dev/config/
 export default defineConfig(() => ({
+  build: { rollupOptions: { input: { main: resolve('index.html'), sufuball: resolve('sport.html') } } },
   plugins: [
     react(),
     tailwindcss(),

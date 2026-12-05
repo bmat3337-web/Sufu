@@ -282,7 +282,7 @@ No national association status should be claimed before the required registratio
 
 - Identify a suitable initial playing location through a documented site assessment.
 - Prepare a temporary or permanent marked field in accordance with the current SUFUball geometry.
-- Preserve the 92 m × 56 m outer Capsule and the established 25.05 m × 3.05 m central Playing Area.
+- Preserve the confirmed 148 m × 56 m outer Capsule (92 m straight longitudinal sides; 28 m end radii) and the established 25.05 m × 3.05 m central Playing Area. The transverse Centre Line is 74 m from either extreme end.
 - Build or obtain prototype balls under the existing ball engineering and test documents.
 - Train the initial participants and umpires on the current working rules.
 - Conduct controlled demonstrations and trial sessions.

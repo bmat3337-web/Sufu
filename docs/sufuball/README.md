@@ -19,6 +19,7 @@ This file is the consolidated SUFUball sport concept and working rules reference
 - [Founding Constitution and Institutional Establishment Framework](./founding-constitution-and-institutional-establishment.md) — proposed constitutional architecture, founding assembly, interim governance, transition to representative permanent institutions and legal-establishment decisions.
 - [Governance, Administration and Institutional Organisation Framework](./governance-administration-framework.md) — working framework for international, regional, national, provincial and grassroots administration. It is a development document, not an adopted constitution or final legal instrument.
 - [Playing Capsule field diagram](./playing-capsule.svg) — schematic field reference; not a construction survey.
+- [Outer Capsule Geometry Correction and Reconciliation Record](./outer-capsule-geometry-correction.md) — confirmed geometry, derivation, superseded interpretation and controlled-document audit record.
 - [National Finance, Accounting, Procurement, Audit and Risk Management Framework](./national-finance-accounting-procurement-audit-and-risk-management-framework.md) — financial governance across all tiers, budgeting, accounting, banking, revenue, grants, procurement, assets, reporting, audit, fraud prevention and institutional risk.
 - [National Ethics, Integrity, Conflicts of Interest, Complaints, Disciplinary and Appeals Framework](./national-ethics-integrity-conflicts-complaints-disciplinary-and-appeals-framework.md) — proposed ethics standards, conflict controls, protected reporting, fair investigation, disciplinary jurisdiction, proportionate outcomes and independent appeals.
 - [Human Resources, Employment, Volunteer Management and Organisational Workforce Governance Framework](./human-resources-employment-volunteer-management-and-organisational-workforce-governance-framework.md) — workforce planning, recruitment, engagement, employee and volunteer management, supervision, performance, remuneration, records, succession and institutional continuity.
@@ -46,23 +47,25 @@ The complete outer field is the **Capsule**. The smaller central capsule is the 
 
 ### 2.1 Outer Capsule — established field reference
 
+The confirmed geometry and its supersession of the earlier interpretation are recorded in [Outer Capsule Geometry Correction](./outer-capsule-geometry-correction.md).
+
 | Parameter | Dimension |
 |---|---:|
-| Overall length, end to end | 92.00 m |
-| Maximum width | 56.00 m |
-| Straight longitudinal side length (each) | 36.00 m |
-| Top semicircle radius | 28.00 m |
-| Bottom semicircle radius | 28.00 m |
-| Centre line from either extreme end | 46.00 m |
+| Overall length, end to end | **148.00 m** |
+| Maximum width | **56.00 m** |
+| Straight longitudinal side length (each) | **92.00 m** |
+| Top semicircle radius | **28.00 m** |
+| Bottom semicircle radius | **28.00 m** |
+| Centre line from either extreme end | **74.00 m** |
 
-Geometry: 36.00 m straight section + 28.00 m top radius + 28.00 m bottom radius = 92.00 m overall length. Width = 2 × 28.00 m = 56.00 m. These outer Capsule dimensions and its midpoint Centre Line are retained as the field reference; they are not changed to fit the inner Playing Area.
+Geometry: each straight longitudinal side is 92.00 m. The two rounded ends each contribute 28.00 m from the tangent point to the extreme end, giving 92.00 + 28.00 + 28.00 = **148.00 m overall length**. Width = 2 × 28.00 m = **56.00 m**. The transverse Centre Line is at the midpoint, **74.00 m from either extreme end**. This confirmed outer Capsule geometry supersedes the earlier 92.00 m overall / 36.00 m straight-side interpretation. The central Playing Area remains a distinct structure with separate dimensions.
 
 ### 2.2 Outer field markings
 
 The Hitting Line, Centre Line and Serving Line are parallel transverse markings. Each crosses the full field width from one longitudinal boundary to the opposite boundary.
 
 - **Hitting Line:** 11.00 m toward the hitting end from the Centre Line.
-- **Centre Line:** across the full width at the midpoint of the Capsule's overall length; 46.00 m from either extreme end.
+- **Centre Line:** across the full width at the midpoint of the Capsule's overall length; 74.00 m from either extreme end.
 - **Serving Line:** 11.00 m toward the serving end from the Centre Line.
 - Hitting Line to Serving Line distance: **22.00 m**.
 
