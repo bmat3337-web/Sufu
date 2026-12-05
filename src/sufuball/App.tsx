@@ -20,7 +20,7 @@ const resources = [
 ];
 
 function Mark() {
-  return <a href="#top" className="brand" aria-label="SUFUball home"><span className="brand-mark"><span /></span><span>SUFU<span className="brand-light">ball</span><sup>®</sup></span></a>;
+  return <a href="#top" className="brand" aria-label="SUFUball home"><span className="brand-mark"><span /></span><span>SUFU<span className="brand-light">ball</span></span></a>;
 }
 
 function CapsuleGraphic() {
@@ -31,7 +31,7 @@ function CapsuleGraphic() {
     </defs>
     <g transform="translate(242.5 15)">
       <rect x="0" y="0" width="155" height="410" rx="77.5" fill="url(#fieldFill)" stroke="#173f32" strokeWidth="3"/>
-      <rect x="0" y="0" width="155" height="410" rx="77.5" fill="url(#dots)"/>
+      <rect x="0" y="0" width="230" height="390" rx="115" fill="url(#dots)"/>
       <line x1="0" y1="205" x2="155" y2="205" stroke="#b8863b" strokeWidth="2.5" strokeDasharray="8 7"/>
       <line x1="0" y1="174.5" x2="155" y2="174.5" stroke="#173f32" strokeWidth="2"/>
       <line x1="0" y1="235.5" x2="155" y2="235.5" stroke="#173f32" strokeWidth="2"/>
