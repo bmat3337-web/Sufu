@@ -6,6 +6,7 @@
 
 This file is the consolidated SUFUball sport concept and working rules reference. Supporting engineering and validation records are maintained alongside it:
 
+- [National Competition, Tournament and Championship Regulations Framework](./national-competition-tournament-and-championship-regulations-framework.md) — competition authority, sanctioning, entry, eligibility, fixtures, match operations, results, standings, protests, discipline and championship readiness.
 - [National Umpire, Coach, Instructor and Technical Official Development and Accreditation Framework](./national-umpire-coach-instructor-technical-official-development-accreditation-framework.md) — workforce roles, rule-specific curricula, competence assessment, accreditation, appointments, continuing development and quality assurance.
 - [National Player Registration, Eligibility, Status and Transfer Framework](./national-player-registration-eligibility-status-and-transfer-framework.md) — player identity, registration lifecycle, club and institutional affiliations, dual participation, transfers, release, eligibility, data protection and appeals.
 - [Schools and Tertiary Institutions Development and Affiliation Framework](./schools-and-tertiary-institutions-development-and-affiliation-framework.md) — institutional approvals, school-age safeguarding, tertiary programmes, institutional clubs, educational development, competitions and progression pathways.
