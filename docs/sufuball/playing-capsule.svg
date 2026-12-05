@@ -11,7 +11,7 @@
  .centre{stroke:#138A8A;stroke-width:3;stroke-dasharray:12 8}
  </style>
 </defs>
-<rect width="1400" height="1500" fill="#fff"/>
+<rect width="1400" height="1600" fill="#fff"/>
 <rect width="1400" height="115" fill="#173f32"/>
 <text x="45" y="58" class="title">SUFUball® — FIELD GEOMETRY</text>
 <text x="45" y="91" class="sub">Established dimensions • schematic views • inner detail enlarged for legibility</text>
