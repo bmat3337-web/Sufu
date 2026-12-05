@@ -6,6 +6,7 @@
 
 This file is the consolidated SUFUball sport concept and working rules reference. Supporting engineering and validation records are maintained alongside it:
 
+- [Club Constitution, Registration and Affiliation Framework](./club-constitution-registration-and-affiliation-framework.md) — model club governance, founding, membership, affiliation stages, operating standards and annual reporting.
 - [Provincial Association Model Constitution and Affiliation Framework](./provincial-association-model-constitution-and-affiliation-framework.md) — model provincial governance constitution, staged recognition, affiliation criteria, application, reporting and national supervision.
 - [Zimbabwe National Administration and Operations Regulations](./zimbabwe-national-administration-and-operations-regulations.md) — proposed operating procedures for national administration, provincial recognition, membership, meetings, elections, finance, records, compliance, safeguarding and reporting.
 - [Zimbabwe National Constitution — SRC Review and Adoption Draft](./zimbabwe-national-constitution-src-review-draft.md) — full working constitution for legal and founder review, with governance articles, membership, provincial affiliation, finance, discipline, safeguarding and SRC filing crosswalk.
