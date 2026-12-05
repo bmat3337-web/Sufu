@@ -6,6 +6,7 @@
 
 This file is the consolidated SUFUball sport concept and working rules reference. Supporting engineering and validation records are maintained alongside it:
 
+- [Schools and Tertiary Institutions Development and Affiliation Framework](./schools-and-tertiary-institutions-development-and-affiliation-framework.md) — institutional approvals, school-age safeguarding, tertiary programmes, institutional clubs, educational development, competitions and progression pathways.
 - [Club Constitution, Registration and Affiliation Framework](./club-constitution-registration-and-affiliation-framework.md) — model club governance, founding, membership, affiliation stages, operating standards and annual reporting.
 - [Provincial Association Model Constitution and Affiliation Framework](./provincial-association-model-constitution-and-affiliation-framework.md) — model provincial governance constitution, staged recognition, affiliation criteria, application, reporting and national supervision.
 - [Zimbabwe National Administration and Operations Regulations](./zimbabwe-national-administration-and-operations-regulations.md) — proposed operating procedures for national administration, provincial recognition, membership, meetings, elections, finance, records, compliance, safeguarding and reporting.
