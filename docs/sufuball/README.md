@@ -6,6 +6,7 @@
 
 This file is the consolidated SUFUball sport concept and working rules reference. Supporting engineering and validation records are maintained alongside it:
 
+- [National Player Registration, Eligibility, Status and Transfer Framework](./national-player-registration-eligibility-status-and-transfer-framework.md) — player identity, registration lifecycle, club and institutional affiliations, dual participation, transfers, release, eligibility, data protection and appeals.
 - [Schools and Tertiary Institutions Development and Affiliation Framework](./schools-and-tertiary-institutions-development-and-affiliation-framework.md) — institutional approvals, school-age safeguarding, tertiary programmes, institutional clubs, educational development, competitions and progression pathways.
 - [Club Constitution, Registration and Affiliation Framework](./club-constitution-registration-and-affiliation-framework.md) — model club governance, founding, membership, affiliation stages, operating standards and annual reporting.
 - [Provincial Association Model Constitution and Affiliation Framework](./provincial-association-model-constitution-and-affiliation-framework.md) — model provincial governance constitution, staged recognition, affiliation criteria, application, reporting and national supervision.
