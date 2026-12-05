@@ -81,8 +81,10 @@ Visual language:
 
 ## 7. Technical architecture
 
-- Existing Vite + React + TypeScript application shell is reused on the dedicated website implementation branch.
-- Public pages are informational and statically rendered by the client application.
+- Existing Vite + React + TypeScript application foundation is retained without replacing its existing marketplace entrypoint or deleting its application modules.
+- The SUFUball public site is a separate Vite HTML entrypoint at `/sport`, with isolated React source under `src/sufuball/` and scoped visual styles.
+- Both entrypoints are included in the Vite build. The existing root application remains mapped to `/`; `/sport` maps to the dedicated sport page.
+- Public pages are informational and client-rendered from static application assets.
 - No database, authentication, player registration, match engine, payment, or administrative application is introduced.
 - Existing marketplace-specific source files are retained in Git history and are not deleted by the website implementation.
 - Deployment configuration and production release are separate approval gates.
@@ -103,12 +105,14 @@ Before public launch:
 1. Reconcile canonical source geometry and drawings.
 2. Review all public sport descriptions against the controlled rules.
 3. Validate all external links and institutional status statements.
-4. Replace any placeholder contact route with a verified official contact channel or remove it.
-5. Perform mobile and desktop visual checks.
-6. Run production build and available tests locally or in an approved environment.
-7. Inspect accessibility, metadata, broken links and browser console.
-8. Review Vercel project/root-directory and branch deployment settings separately.
-9. Obtain explicit production deployment authorisation.
+4. Confirm the deployed Vercel project is connected to this repository and uses the repository root as its build root, with the Vite build command and `dist` output. Confirm the `/sport` rewrite is retained.
+5. Confirm the exact preview URL and build result for the website branch without promoting it to production.
+6. Replace any placeholder contact route with a verified official contact channel or remove it.
+7. Perform mobile and desktop visual checks.
+8. Run production build and available tests locally or in an approved environment.
+9. Inspect accessibility, metadata, broken links and browser console.
+10. Review Vercel project/root-directory and branch deployment settings separately.
+11. Obtain explicit production deployment authorisation.
 
 ## 10. Status
 
