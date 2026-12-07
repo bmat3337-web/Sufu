@@ -135,6 +135,8 @@ The proposed product register shall distinguish:
 
 6.5 The exact playing uniform, sleeve design, garment type, colour allocation and mandatory accessories shall be established only through a separately approved apparel specification or competition regulation.
 
+6.6 The proposed SUFUball Playing Kit and Protective Equipment Specification (SUFU-ZW-KIT-001) records the current design reference and recommended core kit. It remains subject to the approval, evidence and product-validation controls in this Framework; its inclusion does not itself make the kit compulsory or nationally approved.
+
 ## 7. Team identification and uniform differentiation
 
 7.1 Team apparel shall enable players, umpires and spectators to distinguish participating teams clearly.
