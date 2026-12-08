@@ -61,14 +61,15 @@ export default function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const closeMenu = () => setMenuOpen(false);
   return <div id="top" className="site-shell">
+    <a className="skip-link" href="#main-content">Skip to main content</a>
     <div className="topline"><div className="container top-line-inner"><span>AN INDEPENDENT SPORT</span><span>IN DEVELOPMENT · ROOTED IN ZIMBABWE</span></div></div>
     <header className="site-header"><div className="container header-inner"><Mark />
       <nav className="desktop-nav" aria-label="Main navigation">{nav.map(([label, href]) => <a key={href} href={href}>{label}</a>)}</nav>
       <a className="header-cta" href="#resources">Explore the sport <ArrowRight size={15}/></a>
-      <button className="menu-toggle" aria-label={menuOpen ? "Close navigation" : "Open navigation"} aria-expanded={menuOpen} onClick={() => setMenuOpen(v => !v)}>{menuOpen ? <X/> : <Menu/>}</button>
-    </div>{menuOpen && <nav className="mobile-nav" aria-label="Mobile navigation">{nav.map(([label, href]) => <a key={href} href={href} onClick={closeMenu}>{label}<ArrowRight size={15}/></a>)}<a href="#resources" onClick={closeMenu}>Explore the sport<ArrowRight size={15}/></a></nav>}</header>
+      <button className="menu-toggle" aria-label={menuOpen ? "Close navigation" : "Open navigation"} aria-expanded={menuOpen} aria-controls="sufuball-mobile-navigation" onClick={() => setMenuOpen(v => !v)}>{menuOpen ? <X/> : <Menu/>}</button>
+    </div>{menuOpen && <nav id="sufuball-mobile-navigation" className="mobile-nav" aria-label="Mobile navigation">{nav.map(([label, href]) => <a key={href} href={href} onClick={closeMenu}>{label}<ArrowRight size={15}/></a>)}<a href="#resources" onClick={closeMenu}>Explore the sport<ArrowRight size={15}/></a></nav>}</header>
 
-    <main>
+    <main id="main-content">
       <section className="hero">
         <div className="hero-grid" />
         <div className="container hero-content">
