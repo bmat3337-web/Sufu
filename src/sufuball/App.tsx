@@ -13,6 +13,7 @@ const nav = [
 const resources = [
   { title: "Sport concept & working rules", type: "Core sport document", href: "https://github.com/bmat3337-web/Sufu/blob/website/sufuball-official-2026-12-05-r1/docs/sufuball/README.md", description: "The consolidated sport concept, terminology, playing principles and working rules." },
   { title: "Playing capsule diagram", type: "Technical reference", href: "https://github.com/bmat3337-web/Sufu/blob/website/sufuball-official-2026-12-05-r1/docs/sufuball/playing-capsule.svg", description: "The field reference, with established dimensions and playing-area markings." },
+  { title: "Playing kit & protective equipment", type: "Equipment design review draft", href: "https://github.com/bmat3337-web/Sufu/blob/website/sufuball-official-2026-12-05-r1/docs/sufuball/playing-kit-and-protective-equipment-specification.md", description: "The proposed SUFUball home and away kit, integrated protective trouser padding, recommended turf-grip shoes and permitted additional wear." },
   { title: "Zimbabwe establishment framework", type: "Institutional development draft", href: "https://github.com/bmat3337-web/Sufu/blob/website/sufuball-official-2026-12-05-r1/docs/sufuball/zimbabwe-national-establishment-and-launch-framework.md", description: "A proposed pathway for national development, participation and institutional establishment." },
   { title: "Governance framework", type: "Institutional development draft", href: "https://github.com/bmat3337-web/Sufu/blob/website/sufuball-official-2026-12-05-r1/docs/sufuball/governance-administration-framework.md", description: "The proposed international, regional, national and grassroots governance architecture." },
   { title: "Facilities and venue standards", type: "Technical development draft", href: "https://github.com/bmat3337-web/Sufu/blob/website/sufuball-official-2026-12-05-r1/docs/sufuball/national-facilities-playing-grounds-and-venue-development-standards.md", description: "Proposed site, survey, playing-ground, construction, inspection and venue requirements." },
@@ -31,7 +32,7 @@ function CapsuleGraphic() {
     </defs>
     <g transform="translate(242.5 15)">
       <rect x="0" y="0" width="155" height="410" rx="77.5" fill="url(#fieldFill)" stroke="#173f32" strokeWidth="3"/>
-      <rect x="0" y="0" width="230" height="390" rx="115" fill="url(#dots)"/>
+      <rect x="0" y="0" width="155" height="410" rx="77.5" fill="url(#dots)"/>
       <line x1="0" y1="205" x2="155" y2="205" stroke="#b8863b" strokeWidth="2.5" strokeDasharray="8 7"/>
       <line x1="0" y1="174.5" x2="155" y2="174.5" stroke="#173f32" strokeWidth="2"/>
       <line x1="0" y1="235.5" x2="155" y2="235.5" stroke="#173f32" strokeWidth="2"/>
