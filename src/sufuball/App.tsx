@@ -134,4 +134,4 @@ export default function App() {
   </div>;
 }
 
-function ArrowUpRightFallback() { return <ArrowRight size={16} className="rotate-[-45deg]"/>; }
+function ArrowUpRightFallback() { return <ArrowRight size={16} className="arrow-up-right-icon"/>; }
