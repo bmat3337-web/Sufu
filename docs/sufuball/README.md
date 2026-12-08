@@ -1,4 +1,4 @@
-# SUFUball® — Full Sport Concept and Working Rules
+# SUFUball — Full Sport Concept and Working Rules
 
 **Document status:** Consolidated working concept. Confirmed rules, working dimensions and unresolved specifications are distinguished. This document does not claim that unresolved matters are final competition regulations.
 
@@ -26,6 +26,7 @@ This file is the consolidated SUFUball sport concept and working rules reference
 - [National Marketing, Communications, Brand and Intellectual Property Framework](./national-marketing-communications-brand-and-intellectual-property-framework.md) — sport identity, institutional brand governance, marketing, public relations, media, digital channels, sponsorship, licensing, merchandise, copyright and trademark rights controls.
 - [National Medical, Health, Safety, Safeguarding and Participant Welfare Framework](./national-medical-health-safety-safeguarding-and-participant-welfare-framework.md) — duty of care, risk assessment, medical readiness, emergency response, injury management, child and adult safeguarding, incident reporting, privacy and welfare governance.
 - [National Equipment, Apparel, Protective Gear and Technical Product Standards Framework](./national-equipment-apparel-protective-gear-and-technical-product-standards-framework.md) — product categories, ball approval controls, apparel, footwear, protective equipment, officials' equipment, testing, manufacturing quality, procurement and recalls.
+- [Playing Kit and Protective Equipment Specification](./playing-kit-and-protective-equipment-specification.md) — proposed SUFUball home and away kit, integrated hip and thigh padding, recommended turf-grip footwear, caps, additional permitted wear, sizing references and validation requirements. Technical design review draft; not adopted or compulsory.
 - [Ball Engineering Specification](./ball-engineering-specification.md) — controlled prototype-stage ball requirements and approval gates.
 - [Ball Construction Design Framework](./ball-construction-design-framework.md) — candidate construction systems and unresolved design choices.
 - [Ball Material Evaluation Matrix](./ball-material-evaluation-matrix.md) — material comparison criteria and decision gates.
