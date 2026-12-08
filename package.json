@@ -7,7 +7,8 @@
     "dev": "vite optimize && vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "vitest run"
+    "test": "vitest run",
+    "test:sufuball": "node sufuball-static-acceptance.mjs"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.115.0",
